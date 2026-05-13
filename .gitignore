@@ -1,0 +1,36 @@
+# Ignore node_modules for both backend and frontend
+node_modules/
+
+# Backend build/output and local files
+dist/
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+coverage/
+uploads/
+
+# Expo / frontend build output
+.expo/
+web-build/
+
+# Native and debug files
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.pem
+
+# Local environment and build caches
+.env*.local
+*.tsbuildinfo
+
+# Expo-generated type file
+expo-env.d.ts

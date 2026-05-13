@@ -1,0 +1,4 @@
+ALTER TABLE "products"
+  ADD COLUMN "track_stock" BOOLEAN NOT NULL DEFAULT false,
+  ADD COLUMN "stock_on_hand" DECIMAL(12,2) NOT NULL DEFAULT 0,
+  ADD COLUMN "low_stock_threshold" DECIMAL(12,2) NOT NULL DEFAULT 0;
